@@ -1,0 +1,14 @@
+torch
+transformers
+accelerate
+sentence-transformers
+scikit-learn
+joblib
+numpy
+pandas
+matplotlib
+tabulate
+datasets
+gradio
+pypdf
+python-dotenv
